@@ -103,9 +103,9 @@ See the [[Conversation Partner Guide]] for how to run this.
 Afterwards, add the best correction you got to [[Spanish Mistakes Log]].
 
 ## ✅ Finish
-- [ ] Flashcards: every card due today
-- [ ] Quick recall
-- [ ] Read today's words and phrases out loud
-- [ ] Listening
-- [ ] 10-minute conversation, and one correction logged
-- [ ] Log minutes, difficulty (1–5) and a one-line reflection in the properties at the top
+- [x] Flashcards: every card due today
+- [x] Quick recall
+- [x] Read today's words and phrases out loud
+- [x] Listening
+- [x] 10-minute conversation, and one correction logged
+- [x] Log minutes, difficulty (1–5) and a one-line reflection in the properties at the top
