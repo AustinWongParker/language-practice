@@ -55,12 +55,12 @@ Spanish has only **five vowel sounds**, and they never change. They're short and
 
 **Exercise:** Say each word out loud slowly, then fast. Write how many syllables it has.
 
-1. casa → 
-2. leche → 
-3. cinco → 
-4. teléfono → 
-5. universidad → 
-6. abuela → 
+1. casa → 2
+2. leche → 2
+3. cinco → 2
+4. teléfono → 4
+5. universidad → 5
+6. abuela → 3
 
 > [!check]- Answers (check after you try)
 > 1. 2 (ca-sa)
