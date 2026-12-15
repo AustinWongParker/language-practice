@@ -23,18 +23,18 @@ reflection:
 ## 2 · Learn (4 min)
 **Today's 10 words** (from the 1000 most common). Read each word and phrase out loud twice.
 
-| # | Spanish | English | In a phrase |
-|---|---|---|---|
-| 6 | **y** | and | tú y yo = _you and me_ |
-| 7 | **a** | to, at | voy a la playa = _I'm going to the beach_ |
-| 9 | **no** | no, not | no sé = _I don't know_ |
-| 10 | **se** | himself, herself, itself (reflexive) | se llama Ana = _her name is Ana_ |
-| 11 | **un** | a, an (masc.) | un café = _a coffee_ |
-| 12 | **lo** | it, him (object); the (+ adjective) | lo sé = _I know it_ |
-| 13 | **decir** | to say, to tell | decir la verdad = _to tell the truth_ |
-| 14 | **hacer** | to do, to make | ¿qué haces? = _what are you doing?_ |
-| 15 | **su** | his, her, their, your (formal) | su casa = _his/her/their house_ |
-| 16 | **haber** | to have (helper verb); hay = there is/are | hay un problema = _there's a problem_ |
+| #   | Spanish   | English                                   | In a phrase                               |
+| --- | --------- | ----------------------------------------- | ----------------------------------------- |
+| 6   | **y**     | and                                       | tú y yo = _you and me_                    |
+| 7   | **a**     | to, at                                    | voy a la playa = _I'm going to the beach_ |
+| 9   | **no**    | no, not                                   | no sé = _I don't know_                    |
+| 10  | **se**    | himself, herself, itself (reflexive)      | se llama Ana = _her name is Ana_          |
+| 11  | **un**    | a, an (masc.)                             | un café = _a coffee_                      |
+| 12  | **lo**    | it, him (object); the (+ adjective)       | lo sé = _I know it_                       |
+| 13  | **decir** | to say, to tell                           | decir la verdad = _to tell the truth_     |
+| 14  | **hacer** | to do, to make                            | ¿qué haces? = _what are you doing?_       |
+| 15  | **su**    | his, her, their, your (formal)            | su casa = _his/her/their house_           |
+| 16  | **haber** | to have (helper verb); hay = there is/are | hay un problema = _there's a problem_     |
 
 ## 3 · Textbook (5 min): Pronunciation: the five vowels
 Read the rule out loud, do the exercise, then check the answers. All units: [[Textbook Units]].
