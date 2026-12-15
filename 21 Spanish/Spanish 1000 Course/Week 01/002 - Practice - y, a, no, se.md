@@ -3,8 +3,8 @@ type: lesson
 course: Spanish 1000 Course
 lesson: 2
 week: 1
-status: todo
-done_on:
+status: done
+done_on: 2026-12-14
 minutes:
 difficulty:
 reflection:
@@ -112,10 +112,10 @@ See the [[Conversation Partner Guide]] for how to run this.
 Afterwards, add the best correction you got to [[Spanish Mistakes Log]].
 
 ## ✅ Finish
-- [ ] Flashcards: every card due today
-- [ ] Quick recall
-- [ ] Read today's words and phrases out loud
-- [ ] Textbook exercise, answers checked
-- [ ] Listening
-- [ ] 10-minute conversation, and one correction logged
-- [ ] Log minutes, difficulty (1–5) and a one-line reflection in the properties at the top
+- [x] Flashcards: every card due today
+- [x] Quick recall
+- [x] Read today's words and phrases out loud
+- [x] Textbook exercise, answers checked
+- [x] Listening
+- [x] 10-minute conversation, and one correction logged
+- [x] Log minutes, difficulty (1–5) and a one-line reflection in the properties at the top
