@@ -5,9 +5,9 @@ lesson: 2
 week: 1
 status: done
 done_on: 2026-12-14
-minutes:
-difficulty:
-reflection:
+minutes: 40
+difficulty: 3
+reflection: not too bad, i understood more of the recap than i thought. video was really good
 ---
 # Lesson 2 · Practice - y, a, no, se
 **Week 1 · Foundations** · about 30 min · [[Spanish 1000 Course|Course overview]] · ← [[001 - Greetings and how you're feeling|Lesson 1]] · [[003 - Ser for who you are and where you're from|Lesson 3]] →
